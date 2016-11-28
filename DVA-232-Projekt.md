@@ -1,6 +1,3 @@
-#DVA 232 Projekt
-some text...
-
 ###Group members
 * André Caldegren 
 * Anton Roslund 
