@@ -19,7 +19,8 @@ We shouldn't implement more sensors, we should perfect the ones we use.
 ####Grade 3:
 Basic concept 4 sensors
 ####Grade 4:
-One of those should be google vision OR we implement a dashboard.
+One of those should be google vision.  
+If we don't want to implement google vision, Ashin recomends that we implement a dashboard that the usere could customize
 ####Grade 5: 
 It has to be polished. 
 
