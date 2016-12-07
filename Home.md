@@ -32,5 +32,4 @@ It has to be polished.
 * Compass 
 * GPS
 * Speed
-* Image color analyzing - Wille
-* Sound
+* Sound - Wille
