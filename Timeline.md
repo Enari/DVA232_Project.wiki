@@ -6,6 +6,7 @@
 * 16 - Design klar
 * 17 Helg
 * 18 Helg
+
 ##Vecka 51
 * 19 - klar med enhetlig design
 * 20
@@ -14,6 +15,7 @@
 * 23 - Ledig
 * 24 - Ledig
 * 25 - Ledig
+
 ##Vecka 52
 * 26
 * 27
@@ -22,6 +24,7 @@
 * 30 
 * 31 - Ledig
 * 1 - Ledig
+
 ##Vecka 1
 * 2 - Ledig
 * 3 - Börja skriva
@@ -30,6 +33,7 @@
 * 6
 * 7 Helg
 * 8 Helg
+
 ##Vecka 52
 * 9 - Utkast klar
 * 10
