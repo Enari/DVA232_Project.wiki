@@ -1,0 +1,1 @@
+User tests showed that going to the previous page on the back button was confusing. so we changed it to go back to the main menue
