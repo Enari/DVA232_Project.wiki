@@ -7,7 +7,6 @@ Randoms: Bra testprogam. Google vison är kul: smart att använda molnet
 Klasskompis: Bra! Vet inte vad jag ska göra med den: lätt att navigera
 Jonas A: Vision: Inte alltid google får det rätt men sjukt kul. Enkelt att navigera.
 Joel S: Vision: OMG! Accelorometer: uppdaterar snabbt. 
-900000000000000000000000000000000000000000000000000000000
 Afshin: i like the graph. Looks good. 990
 0
-Random girl taking the course: Desibel: det här hade varit bra p900000000000000å jobbet.
+Random girl taking the course: Desibel: det här hade varit bra på jobbet.
